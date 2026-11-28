@@ -2457,5 +2457,22 @@
       }
     ],
     "changed": true
+  },
+  {
+    "at": "2026-11-28T20:17:40.393Z",
+    "sourcesOk": [
+      "blizzard-news",
+      "wowhead-news",
+      "foreverchanges"
+    ],
+    "sourcesFailed": [],
+    "log": [
+      {
+        "kind": "news-added",
+        "id": "news-72acfa07",
+        "detail": "Wowhead: Dire Maul Tribute Chest Rewards Reduced When Resetting Bosses in WoW: Forever"
+      }
+    ],
+    "changed": true
   }
 ]

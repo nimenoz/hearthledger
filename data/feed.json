@@ -1,6 +1,6 @@
 {
-  "version": 84,
-  "updatedAt": "2026-11-27",
+  "version": 85,
+  "updatedAt": "2026-11-28",
   "changes": [
     {
       "id": "release-date",
@@ -2761,6 +2761,18 @@
       "url": "https://www.wowhead.com/news=383979/take-advantage-of-profession-cooldowns-for-goldmaking-in-wow-forever",
       "sourceLabel": "Wowhead",
       "publishedAt": "2026-11-25",
+      "official": false,
+      "tags": [
+        "news"
+      ]
+    },
+    {
+      "id": "news-72acfa07",
+      "title": "Dire Maul Tribute Chest Rewards Reduced When Resetting Bosses in WoW: Forever",
+      "summary": "In WoW: Forever, the Dire Maul Tribute run has changed, with the Tribute Chest dropping less loot for specific actions during the run. Continue reading »",
+      "url": "https://www.wowhead.com/news=383989/dire-maul-tribute-chest-rewards-reduced-when-resetting-bosses-in-wow-forever",
+      "sourceLabel": "Wowhead",
+      "publishedAt": "2026-11-28",
       "official": false,
       "tags": [
         "news"
