@@ -2474,5 +2474,37 @@
       }
     ],
     "changed": true
+  },
+  {
+    "at": "2026-12-01T02:30:51.091Z",
+    "sourcesOk": [
+      "blizzard-news",
+      "wowhead-news",
+      "foreverchanges"
+    ],
+    "sourcesFailed": [],
+    "log": [
+      {
+        "kind": "news-added",
+        "id": "news-29a84321",
+        "detail": "Wowhead: WoW: Forever Nominated for Players' Voice Award for The Game Awards"
+      },
+      {
+        "kind": "news-added",
+        "id": "news-1484ce75",
+        "detail": "Wowhead: Bugged Reagent Economy Legacy Talent Stops Working After Death in WoW: Forever"
+      },
+      {
+        "kind": "news-added",
+        "id": "news-52902036",
+        "detail": "Wowhead: WoW: Forever PTR Added to Battle.Net Launcher"
+      },
+      {
+        "kind": "change-updated",
+        "id": "item-count",
+        "detail": "The beta build showed 6,367 new items and 5,537 changed items. -> The beta build showed 6,377 new items and 5,537 changed items."
+      }
+    ],
+    "changed": true
   }
 ]
