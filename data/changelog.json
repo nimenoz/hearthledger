@@ -2506,5 +2506,42 @@
       }
     ],
     "changed": true
+  },
+  {
+    "at": "2026-12-02T02:57:51.723Z",
+    "sourcesOk": [
+      "blizzard-news",
+      "wowhead-news",
+      "foreverchanges"
+    ],
+    "sourcesFailed": [],
+    "log": [
+      {
+        "kind": "news-added",
+        "id": "news-e07b7369",
+        "detail": "Wowhead: More Health from Stamina & More Powerful Food - WoW: Forever Hotfixes for December 1st"
+      },
+      {
+        "kind": "news-added",
+        "id": "news-7ac9647b",
+        "detail": "Wowhead: No Onyxia Changes and Possible Rep-Locked Bosses: Blizzard Releases Raid Teaser for WoW: Forever"
+      },
+      {
+        "kind": "news-added",
+        "id": "news-432bf3b9",
+        "detail": "Wowhead: Same Weekly Max-Level Gold Quest as Last Week in WoW: Forever"
+      },
+      {
+        "kind": "news-added",
+        "id": "news-03a30c63",
+        "detail": "Wowhead: All Known Biomes in WoW: Forever - Where to Find Them, How to Gear For Them"
+      },
+      {
+        "kind": "change-updated",
+        "id": "item-count",
+        "detail": "The beta build showed 6,377 new items and 5,537 changed items. -> The beta build showed 6,377 new items and 5,240 changed items."
+      }
+    ],
+    "changed": true
   }
 ]
