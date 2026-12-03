@@ -1,6 +1,6 @@
 {
-  "version": 87,
-  "updatedAt": "2026-12-02",
+  "version": 88,
+  "updatedAt": "2026-12-03",
   "changes": [
     {
       "id": "release-date",
@@ -141,7 +141,7 @@
       "id": "item-count",
       "category": "Items",
       "title": "Thousands of item changes",
-      "forever": "The beta build showed 6,377 new items and 5,240 changed items.",
+      "forever": "The beta build showed 6,377 new items and 5,396 changed items.",
       "status": "reported",
       "source": "https://foreverchanges.pro/",
       "sourceLabel": "ForeverChanges (beta data)"
@@ -2857,6 +2857,30 @@
       "url": "https://www.wowhead.com/news=384011/all-known-biomes-in-wow-forever-where-to-find-them-how-to-gear-for-them",
       "sourceLabel": "Wowhead",
       "publishedAt": "2026-12-01",
+      "official": false,
+      "tags": [
+        "news"
+      ]
+    },
+    {
+      "id": "news-1febb50a",
+      "title": "Earn Azeroth Commerce/Durotar Supply Reputation Faster in WoW: Forever",
+      "summary": "In WoW: Forever, players can earn reputation faster with the Azeroth Commerce Authority and Durotar Supply and Logistics with the Forged Delivery Receipts. Continue reading »",
+      "url": "https://www.wowhead.com/news=383976/earn-azeroth-commerce-durotar-supply-reputation-faster-in-wow-forever",
+      "sourceLabel": "Wowhead",
+      "publishedAt": "2026-12-02",
+      "official": false,
+      "tags": [
+        "news"
+      ]
+    },
+    {
+      "id": "news-d3d10b44",
+      "title": "Forever Alone: Self-Found and Under-Leveled in Forever",
+      "summary": "Forever Alone, Self-Found and Under-Levelled, Bonniesdad plays World of Warcraft: Forever the hardest way possible. Continue reading »",
+      "url": "https://www.wowhead.com/news=384018/forever-alone-self-found-and-under-leveled-in-forever",
+      "sourceLabel": "Wowhead",
+      "publishedAt": "2026-12-02",
       "official": false,
       "tags": [
         "news"

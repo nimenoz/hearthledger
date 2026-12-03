@@ -2543,5 +2543,32 @@
       }
     ],
     "changed": true
+  },
+  {
+    "at": "2026-12-03T07:45:40.684Z",
+    "sourcesOk": [
+      "blizzard-news",
+      "wowhead-news",
+      "foreverchanges"
+    ],
+    "sourcesFailed": [],
+    "log": [
+      {
+        "kind": "news-added",
+        "id": "news-1febb50a",
+        "detail": "Wowhead: Earn Azeroth Commerce/Durotar Supply Reputation Faster in WoW: Forever"
+      },
+      {
+        "kind": "news-added",
+        "id": "news-d3d10b44",
+        "detail": "Wowhead: Forever Alone: Self-Found and Under-Leveled in Forever"
+      },
+      {
+        "kind": "change-updated",
+        "id": "item-count",
+        "detail": "The beta build showed 6,377 new items and 5,240 changed items. -> The beta build showed 6,377 new items and 5,396 changed items."
+      }
+    ],
+    "changed": true
   }
 ]
