@@ -1,5 +1,5 @@
 {
-  "version": 89,
+  "version": 90,
   "updatedAt": "2026-12-04",
   "changes": [
     {
@@ -2989,6 +2989,54 @@
       "url": "https://www.wowhead.com/news=384055/break-into-alcaz-prison-new-dungeon-in-wow-forever",
       "sourceLabel": "Wowhead",
       "publishedAt": "2026-12-03",
+      "official": false,
+      "tags": [
+        "news"
+      ]
+    },
+    {
+      "id": "news-67c3f1e6",
+      "title": "Rogues Buffs and Tank Threat Changes - Upcoming Class Tuning Before WoW: Forever Raid Launch",
+      "summary": "Blizzard has posted upcoming class tuning before the WoW: Forever raid launch, buffing rogues and tuning Tank Threat! Continue reading »",
+      "url": "https://www.wowhead.com/news=384100/rogues-buffs-and-tank-threat-changes-upcoming-class-tuning-before-wow-forever",
+      "sourceLabel": "Wowhead",
+      "publishedAt": "2026-12-04",
+      "official": false,
+      "tags": [
+        "news"
+      ]
+    },
+    {
+      "id": "news-7371c81f",
+      "title": "Hunter Nerfed in WoW: Forever Hotfixes",
+      "summary": "With new hotfixes on live servers, Hunters have been nerfed! Continue reading »",
+      "url": "https://www.wowhead.com/news=384099/hunter-nerfed-in-wow-forever-hotfixes",
+      "sourceLabel": "Wowhead",
+      "publishedAt": "2026-12-04",
+      "official": false,
+      "tags": [
+        "news"
+      ]
+    },
+    {
+      "id": "news-fca3ea07",
+      "title": "Patch 12.2 PTR, Talebound & WoW: Forever Podcast - WoW Weekly Recap",
+      "summary": "Blizzard has provided a recap of some of the biggest news for World of Warcraft over the last week, including the Patch 12.2 PTR, Talebound and the WoW: Forever podcast. Continue reading »",
+      "url": "https://www.wowhead.com/news=384097/patch-12-2-ptr-talebound-and-wow-forever-podcast-wow-weekly-recap",
+      "sourceLabel": "Wowhead",
+      "publishedAt": "2026-12-04",
+      "official": false,
+      "tags": [
+        "news"
+      ]
+    },
+    {
+      "id": "news-900f9d69",
+      "title": "Burrow Into Blackmaw Hold: New Dungeon in WoW: Forever",
+      "summary": "Blackmaw Hold is a new dungeon that challenges players in the Level 55-60 bracket in WoW: Forever - take a look at the quests and rewards you'll find inside! Continue reading »",
+      "url": "https://www.wowhead.com/news=384056/burrow-into-blackmaw-hold-new-dungeon-in-wow-forever",
+      "sourceLabel": "Wowhead",
+      "publishedAt": "2026-12-04",
       "official": false,
       "tags": [
         "news"

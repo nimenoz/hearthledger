@@ -2632,5 +2632,37 @@
       }
     ],
     "changed": true
+  },
+  {
+    "at": "2026-12-04T20:58:31.824Z",
+    "sourcesOk": [
+      "blizzard-news",
+      "wowhead-news",
+      "foreverchanges"
+    ],
+    "sourcesFailed": [],
+    "log": [
+      {
+        "kind": "news-added",
+        "id": "news-67c3f1e6",
+        "detail": "Wowhead: Rogues Buffs and Tank Threat Changes - Upcoming Class Tuning Before WoW: Forever Raid Launch"
+      },
+      {
+        "kind": "news-added",
+        "id": "news-7371c81f",
+        "detail": "Wowhead: Hunter Nerfed in WoW: Forever Hotfixes"
+      },
+      {
+        "kind": "news-added",
+        "id": "news-fca3ea07",
+        "detail": "Wowhead: Patch 12.2 PTR, Talebound & WoW: Forever Podcast - WoW Weekly Recap"
+      },
+      {
+        "kind": "news-added",
+        "id": "news-900f9d69",
+        "detail": "Wowhead: Burrow Into Blackmaw Hold: New Dungeon in WoW: Forever"
+      }
+    ],
+    "changed": true
   }
 ]
