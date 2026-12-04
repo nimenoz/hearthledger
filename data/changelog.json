@@ -2570,5 +2570,67 @@
       }
     ],
     "changed": true
+  },
+  {
+    "at": "2026-12-04T08:01:48.377Z",
+    "sourcesOk": [
+      "blizzard-news",
+      "wowhead-news",
+      "foreverchanges"
+    ],
+    "sourcesFailed": [],
+    "log": [
+      {
+        "kind": "news-added",
+        "id": "news-0904bc5f",
+        "detail": "Wowhead: Tier Set Bonuses Updated for WoW: Forever's First Raid Tier"
+      },
+      {
+        "kind": "news-added",
+        "id": "news-92ea3a94",
+        "detail": "Wowhead: Eye for an Eye Talent Fix - WoW: Forever Hotfixes for December 3rd"
+      },
+      {
+        "kind": "news-added",
+        "id": "news-07c59df6",
+        "detail": "Wowhead: Blizzard Clarifies Onyxia Encounter in Latest WoW: Forever Podcast"
+      },
+      {
+        "kind": "news-added",
+        "id": "news-9da2d493",
+        "detail": "Wowhead: Weekly Lockouts Confirmed for WoW: Forever Raids"
+      },
+      {
+        "kind": "news-added",
+        "id": "news-bdf0d9dd",
+        "detail": "Wowhead: WoW: Forever's First Legendary Weapon Confirmed to Be Healer Staff"
+      },
+      {
+        "kind": "news-added",
+        "id": "news-e13aeab5",
+        "detail": "Wowhead: New Pirate-Themed 10-Player Raid Teased in Forever Podcast"
+      },
+      {
+        "kind": "news-added",
+        "id": "news-220a0a0c",
+        "detail": "Wowhead: Blizzard Confirms Reputation Locked Bosses in New WoW: Forever Raid"
+      },
+      {
+        "kind": "news-added",
+        "id": "news-a19e4c79",
+        "detail": "Wowhead: WoW: Forever Podcast Episode 9: Get Ready for Raiding"
+      },
+      {
+        "kind": "news-added",
+        "id": "news-802032e5",
+        "detail": "Wowhead: Break Into Alcaz Prison: New Dungeon in WoW: Forever"
+      },
+      {
+        "kind": "change-updated",
+        "id": "item-count",
+        "detail": "The beta build showed 6,377 new items and 5,396 changed items. -> The beta build showed 6,410 new items and 5,396 changed items."
+      }
+    ],
+    "changed": true
   }
 ]
