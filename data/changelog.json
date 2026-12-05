@@ -2664,5 +2664,27 @@
       }
     ],
     "changed": true
+  },
+  {
+    "at": "2026-12-05T08:00:01.992Z",
+    "sourcesOk": [
+      "blizzard-news",
+      "wowhead-news",
+      "foreverchanges"
+    ],
+    "sourcesFailed": [],
+    "log": [
+      {
+        "kind": "news-added",
+        "id": "news-dd37436b",
+        "detail": "Wowhead: Hunter Nerfs and Blackmaw Hold Purge Change - WoW: Forever Hotfixes for December 4th"
+      },
+      {
+        "kind": "change-updated",
+        "id": "spell-talent-count",
+        "detail": "The beta build showed 767 talent and spell changes compared with Classic. -> The beta build showed 768 talent and spell changes compared with Classic."
+      }
+    ],
+    "changed": true
   }
 ]

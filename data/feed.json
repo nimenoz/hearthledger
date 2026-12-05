@@ -1,6 +1,6 @@
 {
-  "version": 90,
-  "updatedAt": "2026-12-04",
+  "version": 91,
+  "updatedAt": "2026-12-05",
   "changes": [
     {
       "id": "release-date",
@@ -150,7 +150,7 @@
       "id": "spell-talent-count",
       "category": "Classes",
       "title": "Spell and talent changes",
-      "forever": "The beta build showed 767 talent and spell changes compared with Classic.",
+      "forever": "The beta build showed 768 talent and spell changes compared with Classic.",
       "status": "reported",
       "source": "https://foreverchanges.pro/",
       "sourceLabel": "ForeverChanges (beta data)"
@@ -3037,6 +3037,18 @@
       "url": "https://www.wowhead.com/news=384056/burrow-into-blackmaw-hold-new-dungeon-in-wow-forever",
       "sourceLabel": "Wowhead",
       "publishedAt": "2026-12-04",
+      "official": false,
+      "tags": [
+        "news"
+      ]
+    },
+    {
+      "id": "news-dd37436b",
+      "title": "Hunter Nerfs and Blackmaw Hold Purge Change - WoW: Forever Hotfixes for December 4th",
+      "summary": "Blizzard has posted hotfixes for today, which includes the Hunter nerfs from earlier and a small change to Blackmaw Hold. Continue reading »",
+      "url": "https://www.wowhead.com/news=384110/hunter-nerfs-and-blackmaw-hold-purge-change-wow-forever-hotfixes-for-december",
+      "sourceLabel": "Wowhead",
+      "publishedAt": "2026-12-05",
       "official": false,
       "tags": [
         "news"
