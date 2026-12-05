@@ -1,5 +1,5 @@
 {
-  "version": 91,
+  "version": 92,
   "updatedAt": "2026-12-05",
   "changes": [
     {
@@ -3047,6 +3047,18 @@
       "title": "Hunter Nerfs and Blackmaw Hold Purge Change - WoW: Forever Hotfixes for December 4th",
       "summary": "Blizzard has posted hotfixes for today, which includes the Hunter nerfs from earlier and a small change to Blackmaw Hold. Continue reading »",
       "url": "https://www.wowhead.com/news=384110/hunter-nerfs-and-blackmaw-hold-purge-change-wow-forever-hotfixes-for-december",
+      "sourceLabel": "Wowhead",
+      "publishedAt": "2026-12-05",
+      "official": false,
+      "tags": [
+        "news"
+      ]
+    },
+    {
+      "id": "news-f46e6f1b",
+      "title": "Discover the Shapers' Terrace: New Dungeon in WoW: Forever",
+      "summary": "The Shapers' Terrace is a new dungeon that challenges players in the Level 57-60 bracket in WoW: Forever - take a look at the quests and rewards you'll find inside! Continue reading »",
+      "url": "https://www.wowhead.com/news=384058/discover-the-shapers-terrace-new-dungeon-in-wow-forever",
       "sourceLabel": "Wowhead",
       "publishedAt": "2026-12-05",
       "official": false,

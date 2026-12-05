@@ -2686,5 +2686,22 @@
       }
     ],
     "changed": true
+  },
+  {
+    "at": "2026-12-05T20:40:21.687Z",
+    "sourcesOk": [
+      "blizzard-news",
+      "wowhead-news",
+      "foreverchanges"
+    ],
+    "sourcesFailed": [],
+    "log": [
+      {
+        "kind": "news-added",
+        "id": "news-f46e6f1b",
+        "detail": "Wowhead: Discover the Shapers' Terrace: New Dungeon in WoW: Forever"
+      }
+    ],
+    "changed": true
   }
 ]
