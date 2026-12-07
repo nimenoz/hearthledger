@@ -1,6 +1,6 @@
 {
-  "version": 92,
-  "updatedAt": "2026-12-05",
+  "version": 93,
+  "updatedAt": "2026-12-07",
   "changes": [
     {
       "id": "release-date",
@@ -3061,6 +3061,18 @@
       "url": "https://www.wowhead.com/news=384058/discover-the-shapers-terrace-new-dungeon-in-wow-forever",
       "sourceLabel": "Wowhead",
       "publishedAt": "2026-12-05",
+      "official": false,
+      "tags": [
+        "news"
+      ]
+    },
+    {
+      "id": "news-0242d07c",
+      "title": "Removed and Hidden Talents Can Be Activated on WoW: Forever According to Dave on Dev YouTube Video",
+      "summary": "According to a video on Dave on Dev's YouTube channel, you can still activate some old, removed talents using a macro in WoW: Forever. Continue reading »",
+      "url": "https://www.wowhead.com/news=384119/removed-and-hidden-talents-can-be-activated-on-wow-forever-according-to-dave-on",
+      "sourceLabel": "Wowhead",
+      "publishedAt": "2026-12-07",
       "official": false,
       "tags": [
         "news"

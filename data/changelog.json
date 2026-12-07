@@ -2703,5 +2703,22 @@
       }
     ],
     "changed": true
+  },
+  {
+    "at": "2026-12-07T08:30:52.695Z",
+    "sourcesOk": [
+      "blizzard-news",
+      "wowhead-news",
+      "foreverchanges"
+    ],
+    "sourcesFailed": [],
+    "log": [
+      {
+        "kind": "news-added",
+        "id": "news-0242d07c",
+        "detail": "Wowhead: Removed and Hidden Talents Can Be Activated on WoW: Forever According to Dave on Dev YouTube Video"
+      }
+    ],
+    "changed": true
   }
 ]
