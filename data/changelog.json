@@ -2720,5 +2720,42 @@
       }
     ],
     "changed": true
+  },
+  {
+    "at": "2026-12-08T02:16:34.289Z",
+    "sourcesOk": [
+      "blizzard-news",
+      "wowhead-news",
+      "foreverchanges"
+    ],
+    "sourcesFailed": [],
+    "log": [
+      {
+        "kind": "news-added",
+        "id": "news-e5e14d8a",
+        "detail": "Wowhead: Off-Screen Talents Fixed, Class Tuning Now Live - WoW: Forever Hotfixes for December 7, 2026"
+      },
+      {
+        "kind": "news-added",
+        "id": "news-2151192d",
+        "detail": "Wowhead: Vendor Price Nerfed on Some End-Game Dungeon Crafting Materials in WoW: Forever"
+      },
+      {
+        "kind": "news-added",
+        "id": "news-b9970de3",
+        "detail": "Wowhead: Watch the WoW: Forever Short Story, “The Road to Eternity”"
+      },
+      {
+        "kind": "news-added",
+        "id": "news-0fdaa00e",
+        "detail": "Wowhead: How Consumables Stack in WoW: Forever"
+      },
+      {
+        "kind": "change-updated",
+        "id": "item-count",
+        "detail": "The beta build showed 6,410 new items and 5,396 changed items. -> The beta build showed 6,415 new items and 5,396 changed items."
+      }
+    ],
+    "changed": true
   }
 ]
