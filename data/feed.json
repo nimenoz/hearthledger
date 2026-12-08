@@ -1,5 +1,5 @@
 {
-  "version": 94,
+  "version": 95,
   "updatedAt": "2026-12-08",
   "changes": [
     {
@@ -3121,6 +3121,42 @@
       "url": "https://www.wowhead.com/news=384115/how-consumables-stack-in-wow-forever",
       "sourceLabel": "Wowhead",
       "publishedAt": "2026-12-07",
+      "official": false,
+      "tags": [
+        "news"
+      ]
+    },
+    {
+      "id": "news-43d4e956",
+      "title": "WoW: Forever Maintenance Extended - December 8th",
+      "summary": "Blizzard has extended NA maintenance for WoW: Forever on December 8th, 2026. Continue reading »",
+      "url": "https://www.wowhead.com/news=384139/wow-forever-maintenance-extended-december-8th",
+      "sourceLabel": "Wowhead",
+      "publishedAt": "2026-12-08",
+      "official": false,
+      "tags": [
+        "news"
+      ]
+    },
+    {
+      "id": "news-700bece3",
+      "title": "How to Earn Tier 0.5 Gear in WoW: Forever - Gear Up for Raid",
+      "summary": "As players get ready for raiding tomorrow, many are gearing and chasing Tier 0.5 (also known as Dungeon Set 2). This is a long, expensive, and often difficult quest chain with some changes for Forever - take a look at what to do and how to get ready to raid. Continue reading »",
+      "url": "https://www.wowhead.com/news=383962/how-to-earn-tier-0-5-gear-in-wow-forever-gear-up-for-raid",
+      "sourceLabel": "Wowhead",
+      "publishedAt": "2026-12-08",
+      "official": false,
+      "tags": [
+        "news"
+      ]
+    },
+    {
+      "id": "news-39f9c305",
+      "title": "Blizzard Reveals New WoW Stats for WoW: Forever, Midnight and MoP Classic",
+      "summary": "Blizzard has revealed new World of Warcraft stats for all three versions of the game! Continue reading »",
+      "url": "https://www.wowhead.com/news=384135/blizzard-reveals-new-wow-stats-for-wow-forever-midnight-and-mop-classic",
+      "sourceLabel": "Wowhead",
+      "publishedAt": "2026-12-08",
       "official": false,
       "tags": [
         "news"

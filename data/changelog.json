@@ -2757,5 +2757,32 @@
       }
     ],
     "changed": true
+  },
+  {
+    "at": "2026-12-08T18:44:08.094Z",
+    "sourcesOk": [
+      "blizzard-news",
+      "wowhead-news",
+      "foreverchanges"
+    ],
+    "sourcesFailed": [],
+    "log": [
+      {
+        "kind": "news-added",
+        "id": "news-43d4e956",
+        "detail": "Wowhead: WoW: Forever Maintenance Extended - December 8th"
+      },
+      {
+        "kind": "news-added",
+        "id": "news-700bece3",
+        "detail": "Wowhead: How to Earn Tier 0.5 Gear in WoW: Forever - Gear Up for Raid"
+      },
+      {
+        "kind": "news-added",
+        "id": "news-39f9c305",
+        "detail": "Wowhead: Blizzard Reveals New WoW Stats for WoW: Forever, Midnight and MoP Classic"
+      }
+    ],
+    "changed": true
   }
 ]
