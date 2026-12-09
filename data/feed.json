@@ -1,6 +1,6 @@
 {
-  "version": 95,
-  "updatedAt": "2026-12-08",
+  "version": 96,
+  "updatedAt": "2026-12-09",
   "changes": [
     {
       "id": "release-date",
@@ -141,7 +141,7 @@
       "id": "item-count",
       "category": "Items",
       "title": "Thousands of item changes",
-      "forever": "The beta build showed 6,415 new items and 5,396 changed items.",
+      "forever": "The beta build showed 6,415 new items and 5,425 changed items.",
       "status": "reported",
       "source": "https://foreverchanges.pro/",
       "sourceLabel": "ForeverChanges (beta data)"
@@ -150,7 +150,7 @@
       "id": "spell-talent-count",
       "category": "Classes",
       "title": "Spell and talent changes",
-      "forever": "The beta build showed 768 talent and spell changes compared with Classic.",
+      "forever": "The beta build showed 769 talent and spell changes compared with Classic.",
       "status": "reported",
       "source": "https://foreverchanges.pro/",
       "sourceLabel": "ForeverChanges (beta data)"
@@ -3155,6 +3155,54 @@
       "title": "Blizzard Reveals New WoW Stats for WoW: Forever, Midnight and MoP Classic",
       "summary": "Blizzard has revealed new World of Warcraft stats for all three versions of the game! Continue reading »",
       "url": "https://www.wowhead.com/news=384135/blizzard-reveals-new-wow-stats-for-wow-forever-midnight-and-mop-classic",
+      "sourceLabel": "Wowhead",
+      "publishedAt": "2026-12-08",
+      "official": false,
+      "tags": [
+        "news"
+      ]
+    },
+    {
+      "id": "news-00ce93ac",
+      "title": "Stormshroud Pants Now Available in WoW: Forever",
+      "summary": "After over a month of searching, the pattern for Stormshroud Pants has randomly shown up on the original Classic vendors. Continue reading »",
+      "url": "https://www.wowhead.com/news=384155/stormshroud-pants-now-available-in-wow-forever",
+      "sourceLabel": "Wowhead",
+      "publishedAt": "2026-12-09",
+      "official": false,
+      "tags": [
+        "news"
+      ]
+    },
+    {
+      "id": "news-e1ca3c2b",
+      "title": "Massive Crafting Cost Nerfs in WoW: Forever",
+      "summary": "In the latest hotfixes to live servers, over 150 crafting recipes have had their crafting cost reduced. Continue reading »",
+      "url": "https://www.wowhead.com/news=384156/massive-crafting-cost-nerfs-in-wow-forever",
+      "sourceLabel": "Wowhead",
+      "publishedAt": "2026-12-09",
+      "official": false,
+      "tags": [
+        "news"
+      ]
+    },
+    {
+      "id": "news-cef078fb",
+      "title": "Buffs to Pet Health and Changes to Writs - WoW: Forever Hotfixes for December 8, 2026",
+      "summary": "Blizzard has posted hotfixes for today, with buffs to pet health and changes to writs in WoW: Forever. Continue reading »",
+      "url": "https://www.wowhead.com/news=384153/buffs-to-pet-health-and-changes-to-writs-wow-forever-hotfixes-for-december-8",
+      "sourceLabel": "Wowhead",
+      "publishedAt": "2026-12-09",
+      "official": false,
+      "tags": [
+        "news"
+      ]
+    },
+    {
+      "id": "news-06ddbb6c",
+      "title": "Purple Campfire Toy Removed from Players - WoW: Forever Launch Celebration Over",
+      "summary": "With the weekly reset today, say goodbye to the Pouch of Violet Dust toy and purple campfires. Continue reading »",
+      "url": "https://www.wowhead.com/news=384148/purple-campfire-toy-removed-from-players-wow-forever-launch-celebration-over",
       "sourceLabel": "Wowhead",
       "publishedAt": "2026-12-08",
       "official": false,

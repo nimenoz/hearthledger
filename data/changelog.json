@@ -2784,5 +2784,47 @@
       }
     ],
     "changed": true
+  },
+  {
+    "at": "2026-12-09T11:39:37.558Z",
+    "sourcesOk": [
+      "blizzard-news",
+      "wowhead-news",
+      "foreverchanges"
+    ],
+    "sourcesFailed": [],
+    "log": [
+      {
+        "kind": "news-added",
+        "id": "news-00ce93ac",
+        "detail": "Wowhead: Stormshroud Pants Now Available in WoW: Forever"
+      },
+      {
+        "kind": "news-added",
+        "id": "news-e1ca3c2b",
+        "detail": "Wowhead: Massive Crafting Cost Nerfs in WoW: Forever"
+      },
+      {
+        "kind": "news-added",
+        "id": "news-cef078fb",
+        "detail": "Wowhead: Buffs to Pet Health and Changes to Writs - WoW: Forever Hotfixes for December 8, 2026"
+      },
+      {
+        "kind": "news-added",
+        "id": "news-06ddbb6c",
+        "detail": "Wowhead: Purple Campfire Toy Removed from Players - WoW: Forever Launch Celebration Over"
+      },
+      {
+        "kind": "change-updated",
+        "id": "item-count",
+        "detail": "The beta build showed 6,415 new items and 5,396 changed items. -> The beta build showed 6,415 new items and 5,425 changed items."
+      },
+      {
+        "kind": "change-updated",
+        "id": "spell-talent-count",
+        "detail": "The beta build showed 768 talent and spell changes compared with Classic. -> The beta build showed 769 talent and spell changes compared with Classic."
+      }
+    ],
+    "changed": true
   }
 ]
