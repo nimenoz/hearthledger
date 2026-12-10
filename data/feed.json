@@ -1,5 +1,5 @@
 {
-  "version": 97,
+  "version": 98,
   "updatedAt": "2026-12-10",
   "changes": [
     {
@@ -141,7 +141,7 @@
       "id": "item-count",
       "category": "Items",
       "title": "Thousands of item changes",
-      "forever": "The beta build showed 6,574 new items and 5,435 changed items.",
+      "forever": "The beta build showed 6,818 new items and 5,436 changed items.",
       "status": "reported",
       "source": "https://foreverchanges.pro/",
       "sourceLabel": "ForeverChanges (beta data)"
@@ -3289,6 +3289,102 @@
       "url": "https://www.wowhead.com/news=383183/where-will-the-story-go-next-in-wow-forever",
       "sourceLabel": "Wowhead",
       "publishedAt": "2026-12-09",
+      "official": false,
+      "tags": [
+        "news"
+      ]
+    },
+    {
+      "id": "news-1a692872",
+      "title": "Over 300 New Items Discovered from the WoW: Forever's Newest Raids",
+      "summary": "Over 300 new items were discovered yesterday from WoW: Forever's first raid tier and we're highlighting some of the coolest new items! Continue reading »",
+      "url": "https://www.wowhead.com/news=384180/over-300-new-items-discovered-from-the-wow-forevers-newest-raids",
+      "sourceLabel": "Wowhead",
+      "publishedAt": "2026-12-10",
+      "official": false,
+      "tags": [
+        "news"
+      ]
+    },
+    {
+      "id": "news-dbf24466",
+      "title": "The Dawn Waker Secret has been Solved in WoW: Forever (For Now?)",
+      "summary": "The Secret Finding Discord seems to have discovered the end of the Dawn Waker secret in WoW: Forever - but could there be more to come? Continue reading »",
+      "url": "https://www.wowhead.com/news=384178/the-dawn-waker-secret-has-been-solved-in-wow-forever-for-now",
+      "sourceLabel": "Wowhead",
+      "publishedAt": "2026-12-10",
+      "official": false,
+      "tags": [
+        "news"
+      ]
+    },
+    {
+      "id": "news-e64b8687",
+      "title": "Holy Paladin and Restoration Shamans Struggling in WoW: Forever Raids",
+      "summary": "Players have quickly identified how weak Holy Paladins and Restoration Shamans feel in WoW: Forever's newest raids, as Kris Zierhut comments on the podcast that Holy Paladin is the best single-target healer. Continue reading »",
+      "url": "https://www.wowhead.com/news=384183/holy-paladin-and-restoration-shamans-struggling-in-wow-forever-raids",
+      "sourceLabel": "Wowhead",
+      "publishedAt": "2026-12-10",
+      "official": false,
+      "tags": [
+        "news"
+      ]
+    },
+    {
+      "id": "news-332b4fd5",
+      "title": "WoW: Forever Podcast Episode 10: Design Philosophy",
+      "summary": "The last episode of the WoW: Forever podcast for 2026 has been released, covering Blizzard's design philosophy for WoW: Forever! Continue reading »",
+      "url": "https://www.wowhead.com/news=384182/wow-forever-podcast-episode-10-design-philosophy",
+      "sourceLabel": "Wowhead",
+      "publishedAt": "2026-12-10",
+      "official": false,
+      "tags": [
+        "news"
+      ]
+    },
+    {
+      "id": "news-07b88d8f",
+      "title": "Josh \"Aggrend\" Greenfield Responds to WoW: Forever's Raid Difficulty",
+      "summary": "Josh \"Aggrend\" Greenfield has shared his thoughts on the WoW: Forever raid difficulty on social media. Continue reading »",
+      "url": "https://www.wowhead.com/news=384181/josh-aggrend-greenfield-responds-to-wow-forevers-raid-difficulty",
+      "sourceLabel": "Wowhead",
+      "publishedAt": "2026-12-10",
+      "official": false,
+      "tags": [
+        "news"
+      ]
+    },
+    {
+      "id": "news-f3f40e9c",
+      "title": "Emergency Realm Maintenance Tonight for WoW: Forever",
+      "summary": "Blizzard has announced emergency WoW: Forever realm maintenance tonight to fix a critical issue. Continue reading »",
+      "url": "https://www.wowhead.com/news=384176/emergency-realm-maintenance-tonight-for-wow-forever",
+      "sourceLabel": "Wowhead",
+      "publishedAt": "2026-12-10",
+      "official": false,
+      "tags": [
+        "news"
+      ]
+    },
+    {
+      "id": "news-81d076b1",
+      "title": "World First Hyjal Summit Cleared by Vexillum in WoW: Forever",
+      "summary": "Vexillum has cleared Hyjal Summit as the World First guild in the first raid tier of WoW: Forever! Continue reading »",
+      "url": "https://www.wowhead.com/news=384174/world-first-hyjal-summit-cleared-by-vexillum-in-wow-forever",
+      "sourceLabel": "Wowhead",
+      "publishedAt": "2026-12-10",
+      "official": false,
+      "tags": [
+        "news"
+      ]
+    },
+    {
+      "id": "news-991c7692",
+      "title": "Earn New Rings from Barrow Deeps Reputation Farming in WoW: Forever",
+      "summary": "A new ring can be obtained at Friendly reputation with the Watchers, which players can get from farming trash in the Barrow Deeps raid. Continue reading »",
+      "url": "https://www.wowhead.com/news=384172/earn-new-rings-from-barrow-deeps-reputation-farming-in-wow-forever",
+      "sourceLabel": "Wowhead",
+      "publishedAt": "2026-12-10",
       "official": false,
       "tags": [
         "news"

@@ -2878,5 +2878,62 @@
       }
     ],
     "changed": true
+  },
+  {
+    "at": "2026-12-10T23:02:43.383Z",
+    "sourcesOk": [
+      "blizzard-news",
+      "wowhead-news",
+      "foreverchanges"
+    ],
+    "sourcesFailed": [],
+    "log": [
+      {
+        "kind": "news-added",
+        "id": "news-1a692872",
+        "detail": "Wowhead: Over 300 New Items Discovered from the WoW: Forever's Newest Raids"
+      },
+      {
+        "kind": "news-added",
+        "id": "news-dbf24466",
+        "detail": "Wowhead: The Dawn Waker Secret has been Solved in WoW: Forever (For Now?)"
+      },
+      {
+        "kind": "news-added",
+        "id": "news-e64b8687",
+        "detail": "Wowhead: Holy Paladin and Restoration Shamans Struggling in WoW: Forever Raids"
+      },
+      {
+        "kind": "news-added",
+        "id": "news-332b4fd5",
+        "detail": "Wowhead: WoW: Forever Podcast Episode 10: Design Philosophy"
+      },
+      {
+        "kind": "news-added",
+        "id": "news-07b88d8f",
+        "detail": "Wowhead: Josh \"Aggrend\" Greenfield Responds to WoW: Forever's Raid Difficulty"
+      },
+      {
+        "kind": "news-added",
+        "id": "news-f3f40e9c",
+        "detail": "Wowhead: Emergency Realm Maintenance Tonight for WoW: Forever"
+      },
+      {
+        "kind": "news-added",
+        "id": "news-81d076b1",
+        "detail": "Wowhead: World First Hyjal Summit Cleared by Vexillum in WoW: Forever"
+      },
+      {
+        "kind": "news-added",
+        "id": "news-991c7692",
+        "detail": "Wowhead: Earn New Rings from Barrow Deeps Reputation Farming in WoW: Forever"
+      },
+      {
+        "kind": "change-updated",
+        "id": "item-count",
+        "detail": "The beta build showed 6,574 new items and 5,435 changed items. -> The beta build showed 6,818 new items and 5,436 changed items."
+      }
+    ],
+    "changed": true
   }
 ]
