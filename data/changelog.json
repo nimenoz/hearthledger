@@ -2826,5 +2826,57 @@
       }
     ],
     "changed": true
+  },
+  {
+    "at": "2026-12-10T03:17:53.792Z",
+    "sourcesOk": [
+      "blizzard-news",
+      "wowhead-news",
+      "foreverchanges"
+    ],
+    "sourcesFailed": [],
+    "log": [
+      {
+        "kind": "news-added",
+        "id": "news-bd675289",
+        "detail": "Wowhead: Farm Reputation with Trash Runs to Unlock Later Raid Bosses Faster in WoW: Forever"
+      },
+      {
+        "kind": "news-added",
+        "id": "news-74934b1b",
+        "detail": "Wowhead: Tier Token Groupings in WoW: Forever"
+      },
+      {
+        "kind": "news-added",
+        "id": "news-686ff78b",
+        "detail": "Wowhead: New Cloth Healing Pants Grant Double Spell Power at Night in WoW: Forever"
+      },
+      {
+        "kind": "news-added",
+        "id": "news-14945282",
+        "detail": "Wowhead: World Buffs Apply in All Capital Cities - WoW: Forever Hotfixes for December 9th, 2026"
+      },
+      {
+        "kind": "news-added",
+        "id": "news-2b9e4020",
+        "detail": "Wowhead: Forever Raid Compendium: Barrow Deeps, Onyxia's Lair, and Hyjal Summit"
+      },
+      {
+        "kind": "news-added",
+        "id": "news-32b425a4",
+        "detail": "Wowhead: Players Can Now Skin Mobs Above Level 60 in WoW: Forever"
+      },
+      {
+        "kind": "news-added",
+        "id": "news-3f204deb",
+        "detail": "Wowhead: Where Will the Story Go Next in WoW: Forever?"
+      },
+      {
+        "kind": "change-updated",
+        "id": "item-count",
+        "detail": "The beta build showed 6,415 new items and 5,425 changed items. -> The beta build showed 6,574 new items and 5,435 changed items."
+      }
+    ],
+    "changed": true
   }
 ]

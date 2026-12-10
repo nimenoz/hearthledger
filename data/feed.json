@@ -1,6 +1,6 @@
 {
-  "version": 96,
-  "updatedAt": "2026-12-09",
+  "version": 97,
+  "updatedAt": "2026-12-10",
   "changes": [
     {
       "id": "release-date",
@@ -141,7 +141,7 @@
       "id": "item-count",
       "category": "Items",
       "title": "Thousands of item changes",
-      "forever": "The beta build showed 6,415 new items and 5,425 changed items.",
+      "forever": "The beta build showed 6,574 new items and 5,435 changed items.",
       "status": "reported",
       "source": "https://foreverchanges.pro/",
       "sourceLabel": "ForeverChanges (beta data)"
@@ -3205,6 +3205,90 @@
       "url": "https://www.wowhead.com/news=384148/purple-campfire-toy-removed-from-players-wow-forever-launch-celebration-over",
       "sourceLabel": "Wowhead",
       "publishedAt": "2026-12-08",
+      "official": false,
+      "tags": [
+        "news"
+      ]
+    },
+    {
+      "id": "news-bd675289",
+      "title": "Farm Reputation with Trash Runs to Unlock Later Raid Bosses Faster in WoW: Forever",
+      "summary": "Before you start killing bosses in the Barrow Deeps raid, you can farm trash for Friendly reputation to get closer to unlocking the final bosses. Continue reading »",
+      "url": "https://www.wowhead.com/news=384170/farm-reputation-with-trash-runs-to-unlock-later-raid-bosses-faster-in-wow",
+      "sourceLabel": "Wowhead",
+      "publishedAt": "2026-12-10",
+      "official": false,
+      "tags": [
+        "news"
+      ]
+    },
+    {
+      "id": "news-74934b1b",
+      "title": "Tier Token Groupings in WoW: Forever",
+      "summary": "Find out which classes you're competing against for your tier tokens in WoW: Forever! Continue reading »",
+      "url": "https://www.wowhead.com/news=384171/tier-token-groupings-in-wow-forever",
+      "sourceLabel": "Wowhead",
+      "publishedAt": "2026-12-10",
+      "official": false,
+      "tags": [
+        "news"
+      ]
+    },
+    {
+      "id": "news-686ff78b",
+      "title": "New Cloth Healing Pants Grant Double Spell Power at Night in WoW: Forever",
+      "summary": "One of the new items from the WoW: Forever raids is cloth healing pants that double their spell power at night. Continue reading »",
+      "url": "https://www.wowhead.com/news=384169/new-cloth-healing-pants-grant-double-spell-power-at-night-in-wow-forever",
+      "sourceLabel": "Wowhead",
+      "publishedAt": "2026-12-10",
+      "official": false,
+      "tags": [
+        "news"
+      ]
+    },
+    {
+      "id": "news-14945282",
+      "title": "World Buffs Apply in All Capital Cities - WoW: Forever Hotfixes for December 9th, 2026",
+      "summary": "All capital cities will now apply World Buffs instead of the low-level questing zones, such as The Barrens. Continue reading »",
+      "url": "https://www.wowhead.com/news=384166/world-buffs-apply-in-all-capital-cities-wow-forever-hotfixes-for-december-9th",
+      "sourceLabel": "Wowhead",
+      "publishedAt": "2026-12-09",
+      "official": false,
+      "tags": [
+        "news"
+      ]
+    },
+    {
+      "id": "news-2b9e4020",
+      "title": "Forever Raid Compendium: Barrow Deeps, Onyxia's Lair, and Hyjal Summit",
+      "summary": "Forever's first set of raids is live in just a few short hours, and Wowhead has all the guides you need to succeed in your encounters with the new content, from drops to strategies and more! Continue reading »",
+      "url": "https://www.wowhead.com/news=384159/forever-raid-compendium-barrow-deeps-onyxias-lair-and-hyjal-summit",
+      "sourceLabel": "Wowhead",
+      "publishedAt": "2026-12-09",
+      "official": false,
+      "tags": [
+        "news"
+      ]
+    },
+    {
+      "id": "news-32b425a4",
+      "title": "Players Can Now Skin Mobs Above Level 60 in WoW: Forever",
+      "summary": "Players can now skin mobs above level 60 in WoW: Forever, including the Beast in Upper Blackrock Spire. Continue reading »",
+      "url": "https://www.wowhead.com/news=384157/players-can-now-skin-mobs-above-level-60-in-wow-forever",
+      "sourceLabel": "Wowhead",
+      "publishedAt": "2026-12-09",
+      "official": false,
+      "tags": [
+        "news"
+      ]
+    },
+    {
+      "id": "news-3f204deb",
+      "title": "Where Will the Story Go Next in WoW: Forever?",
+      "summary": "WoW: Forever's story diverges from retail WoW, offering a whole new timeline of possibilities. What new and reimagined zones might Forever take us to in the future, now that raids are almost open? Continue reading »",
+      "url": "https://www.wowhead.com/news=383183/where-will-the-story-go-next-in-wow-forever",
+      "sourceLabel": "Wowhead",
+      "publishedAt": "2026-12-09",
       "official": false,
       "tags": [
         "news"
