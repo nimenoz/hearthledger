@@ -2935,5 +2935,32 @@
       }
     ],
     "changed": true
+  },
+  {
+    "at": "2026-12-11T15:21:40.403Z",
+    "sourcesOk": [
+      "blizzard-news",
+      "wowhead-news",
+      "foreverchanges"
+    ],
+    "sourcesFailed": [],
+    "log": [
+      {
+        "kind": "news-added",
+        "id": "news-83a04f5c",
+        "detail": "Wowhead: Reset Cheese Fixed on Drakkisath in UBRS - WoW: Forever Hotfixes for December 10th"
+      },
+      {
+        "kind": "news-added",
+        "id": "news-f6cebfd8",
+        "detail": "Wowhead: Massive WoW: Forever Raid Nerfs to Barrow Deeps and Hyjal Summit - 25% Melee Damage Across the Board"
+      },
+      {
+        "kind": "change-updated",
+        "id": "item-count",
+        "detail": "The beta build showed 6,818 new items and 5,436 changed items. -> The beta build showed 6,889 new items and 5,436 changed items."
+      }
+    ],
+    "changed": true
   }
 ]

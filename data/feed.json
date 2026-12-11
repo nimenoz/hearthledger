@@ -1,6 +1,6 @@
 {
-  "version": 98,
-  "updatedAt": "2026-12-10",
+  "version": 99,
+  "updatedAt": "2026-12-11",
   "changes": [
     {
       "id": "release-date",
@@ -141,7 +141,7 @@
       "id": "item-count",
       "category": "Items",
       "title": "Thousands of item changes",
-      "forever": "The beta build showed 6,818 new items and 5,436 changed items.",
+      "forever": "The beta build showed 6,889 new items and 5,436 changed items.",
       "status": "reported",
       "source": "https://foreverchanges.pro/",
       "sourceLabel": "ForeverChanges (beta data)"
@@ -3383,6 +3383,30 @@
       "title": "Earn New Rings from Barrow Deeps Reputation Farming in WoW: Forever",
       "summary": "A new ring can be obtained at Friendly reputation with the Watchers, which players can get from farming trash in the Barrow Deeps raid. Continue reading »",
       "url": "https://www.wowhead.com/news=384172/earn-new-rings-from-barrow-deeps-reputation-farming-in-wow-forever",
+      "sourceLabel": "Wowhead",
+      "publishedAt": "2026-12-10",
+      "official": false,
+      "tags": [
+        "news"
+      ]
+    },
+    {
+      "id": "news-83a04f5c",
+      "title": "Reset Cheese Fixed on Drakkisath in UBRS - WoW: Forever Hotfixes for December 10th",
+      "summary": "Blizzard has posted hotfixes for today, which includes removing the reset cheese from the last boss in UBRS and nerfs to Barrow Deeps and Hyjal Summit raids. Continue reading »",
+      "url": "https://www.wowhead.com/news=384192/reset-cheese-fixed-on-drakkisath-in-ubrs-wow-forever-hotfixes-for-december-10th",
+      "sourceLabel": "Wowhead",
+      "publishedAt": "2026-12-11",
+      "official": false,
+      "tags": [
+        "news"
+      ]
+    },
+    {
+      "id": "news-f6cebfd8",
+      "title": "Massive WoW: Forever Raid Nerfs to Barrow Deeps and Hyjal Summit - 25% Melee Damage Across the Board",
+      "summary": "Blizzard has pushed massive nerfs to the new raids in WoW: Forever, reducing the health and damage of many enemies in the raids. Continue reading »",
+      "url": "https://www.wowhead.com/news=384190/massive-wow-forever-raid-nerfs-to-barrow-deeps-and-hyjal-summit",
       "sourceLabel": "Wowhead",
       "publishedAt": "2026-12-10",
       "official": false,
