@@ -2962,5 +2962,57 @@
       }
     ],
     "changed": true
+  },
+  {
+    "at": "2026-12-12T09:44:29.583Z",
+    "sourcesOk": [
+      "blizzard-news",
+      "wowhead-news",
+      "foreverchanges"
+    ],
+    "sourcesFailed": [],
+    "log": [
+      {
+        "kind": "news-added",
+        "id": "news-a0643359",
+        "detail": "Wowhead: Holy Paladin, Restoration Shaman and Warrior Buffs Coming Next Week - Upcoming WoW: Forever Class Tuning Incoming"
+      },
+      {
+        "kind": "news-added",
+        "id": "news-d5eff8c0",
+        "detail": "Wowhead: More Changes to Anara Chillwind in Hyjal Summit - WoW: Forever Hotfixes for December 11th"
+      },
+      {
+        "kind": "news-added",
+        "id": "news-5d44311f",
+        "detail": "Wowhead: Adjustments to WoW: Forever Consumables Now Live - Duration Increases and Reductions to Herb Costs"
+      },
+      {
+        "kind": "news-added",
+        "id": "news-ea60490e",
+        "detail": "Wowhead: Josh Greenfield Announces Significant Reduction to Consumable Cost Coming in WoW: Forever"
+      },
+      {
+        "kind": "news-added",
+        "id": "news-fe70fcbf",
+        "detail": "Wowhead: WoW: Forever Raids, Forever Podcast, Midnight Season 3 Delves - WoW Weekly"
+      },
+      {
+        "kind": "news-added",
+        "id": "news-2fdbc05c",
+        "detail": "Wowhead: Mage and Priest Shields Buffed in Latest Hotfixes for WoW: Forever"
+      },
+      {
+        "kind": "change-updated",
+        "id": "item-count",
+        "detail": "The beta build showed 6,889 new items and 5,436 changed items. -> The beta build showed 6,890 new items and 5,442 changed items."
+      },
+      {
+        "kind": "change-updated",
+        "id": "spell-talent-count",
+        "detail": "The beta build showed 769 talent and spell changes compared with Classic. -> The beta build showed 770 talent and spell changes compared with Classic."
+      }
+    ],
+    "changed": true
   }
 ]
