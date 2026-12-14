@@ -3014,5 +3014,22 @@
       }
     ],
     "changed": true
+  },
+  {
+    "at": "2026-12-14T14:27:05.130Z",
+    "sourcesOk": [
+      "blizzard-news",
+      "wowhead-news",
+      "foreverchanges"
+    ],
+    "sourcesFailed": [],
+    "log": [
+      {
+        "kind": "change-updated",
+        "id": "item-count",
+        "detail": "The beta build showed 6,890 new items and 5,442 changed items. -> The beta build showed 6,891 new items and 5,442 changed items."
+      }
+    ],
+    "changed": true
   }
 ]
