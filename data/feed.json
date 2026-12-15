@@ -1,6 +1,6 @@
 {
-  "version": 101,
-  "updatedAt": "2026-12-14",
+  "version": 102,
+  "updatedAt": "2026-12-15",
   "changes": [
     {
       "id": "release-date",
@@ -141,7 +141,7 @@
       "id": "item-count",
       "category": "Items",
       "title": "Thousands of item changes",
-      "forever": "The beta build showed 6,891 new items and 5,442 changed items.",
+      "forever": "The beta build showed 6,892 new items and 5,442 changed items.",
       "status": "reported",
       "source": "https://foreverchanges.pro/",
       "sourceLabel": "ForeverChanges (beta data)"
@@ -3481,6 +3481,66 @@
       "url": "https://www.wowhead.com/news=384196/mage-and-priest-shields-buffed-in-latest-hotfixes",
       "sourceLabel": "Wowhead",
       "publishedAt": "2026-12-11",
+      "official": false,
+      "tags": [
+        "news"
+      ]
+    },
+    {
+      "id": "news-40294c57",
+      "title": "Blizzard Buffing PvP Gear Soon in WoW: Forever",
+      "summary": "Blizzard has announced that they are buffing PvP gear soon in WoW: Forever. Continue reading »",
+      "url": "https://www.wowhead.com/news=384232/blizzard-buffing-pvp-gear-soon-in-wow-forever",
+      "sourceLabel": "Wowhead",
+      "publishedAt": "2026-12-15",
+      "official": false,
+      "tags": [
+        "news"
+      ]
+    },
+    {
+      "id": "news-07658f3e",
+      "title": "Raid Fixes - WoW: Forever Hotfixes for December 14, 2026",
+      "summary": "Blizzard has posted hotfixes for today, which include fixes to raid and raid item buffs! Continue reading »",
+      "url": "https://www.wowhead.com/news=384230/patch-wow-forever-hotfixes-december-14-2026",
+      "sourceLabel": "Wowhead",
+      "publishedAt": "2026-12-15",
+      "official": false,
+      "tags": [
+        "news"
+      ]
+    },
+    {
+      "id": "news-5d7a289a",
+      "title": "Rallying Cry of the Dragonslayer World Buff is Fantastic for Leveling in Forever",
+      "summary": "The Rallying Cry of the Dragonslayer World Buff in Forever provides more stats than the Classic version and is especially potent for leveling! Continue reading »",
+      "url": "https://www.wowhead.com/news=384221/rallying-cry-of-the-dragonslayer-world-buff-is-fantastic-for-leveling-in-forever",
+      "sourceLabel": "Wowhead",
+      "publishedAt": "2026-12-15",
+      "official": false,
+      "tags": [
+        "news"
+      ]
+    },
+    {
+      "id": "news-32497453",
+      "title": "Over 350 Items Buffed from Raids and End-Game in WoW: Forever",
+      "summary": "Blizzard has buffed over 350 items from the endgame in WoW: Forever. Check out all the changes here! Continue reading »",
+      "url": "https://www.wowhead.com/news=384226/over-350-items-buffed-from-onyxia-barrow-deeps-hyjal-summit-in-wow-forever",
+      "sourceLabel": "Wowhead",
+      "publishedAt": "2026-12-14",
+      "official": false,
+      "tags": [
+        "news"
+      ]
+    },
+    {
+      "id": "news-89679e7e",
+      "title": "[FIXED] Players Unable to Log into WoW: Forever After Patch Update",
+      "summary": "Players who have updated to a new WoW: Forever patch are unable to log in. Continue reading »",
+      "url": "https://www.wowhead.com/news=384223/players-unable-to-log-into-wow-forever-after-patch-update",
+      "sourceLabel": "Wowhead",
+      "publishedAt": "2026-12-14",
       "official": false,
       "tags": [
         "news"
