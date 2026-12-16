@@ -1,23 +1,5 @@
 [
   {
-    "at": "2026-10-17T09:04:21.371Z",
-    "sourcesOk": [
-      "blizzard-news",
-      "wowhead-news",
-      "reddit-r-wow",
-      "foreverchanges"
-    ],
-    "sourcesFailed": [],
-    "log": [
-      {
-        "kind": "news-removed",
-        "id": "news-8b691069",
-        "detail": "Wowhead: Join the World of Warcraft: Forever Stress Test on October 19th"
-      }
-    ],
-    "changed": true
-  },
-  {
     "at": "2026-10-17T09:16:00.924Z",
     "sourcesOk": [
       "blizzard-news",
@@ -2922,6 +2904,68 @@
         "kind": "change-updated",
         "id": "item-count",
         "detail": "The beta build showed 6,891 new items and 5,442 changed items. -> The beta build showed 6,892 new items and 5,442 changed items."
+      }
+    ],
+    "changed": true
+  },
+  {
+    "at": "2026-12-16T08:41:20.908Z",
+    "sourcesOk": [
+      "blizzard-news",
+      "wowhead-news",
+      "foreverchanges"
+    ],
+    "sourcesFailed": [],
+    "log": [
+      {
+        "kind": "news-added",
+        "id": "news-defd2801",
+        "detail": "Wowhead: Blizzard Acknowledges Consumble Issue with WoW: Forever Raids - Almost Every Encounter Will Be Nerfed Soon"
+      },
+      {
+        "kind": "news-added",
+        "id": "news-fdbc9954",
+        "detail": "Wowhead: Over 250 More Items Buffed in WoW: Forever Hotfixes - PvP Gear, Tier Gear & Barrow Deeps Rep Rings"
+      },
+      {
+        "kind": "news-added",
+        "id": "news-d6d78c94",
+        "detail": "Wowhead: SD Models for Skyborne and Skyborne Druid Forms Revealed on Forever PTR"
+      },
+      {
+        "kind": "news-added",
+        "id": "news-91a54611",
+        "detail": "Wowhead: Health and Damage Nerfs to Barrow Deeps and Hyjal Summit Raids - WoW: Forever Hotfixes for December 15, 2026"
+      },
+      {
+        "kind": "news-added",
+        "id": "news-aecf68f6",
+        "detail": "Wowhead: Hidden Ninth Boss Discovered in Barrow Deeps Raid - WoW: Forever"
+      },
+      {
+        "kind": "news-added",
+        "id": "news-dc9c0e14",
+        "detail": "Wowhead: Ice Bear Claims World First 22/22 Raid Tier Completion in WoW: Forever"
+      },
+      {
+        "kind": "news-added",
+        "id": "news-bb2ae0c0",
+        "detail": "Wowhead: Final Boss Nerfed - Barrow Deeps and Hyjal Summit Raid Nerfs in WoW: Forever"
+      },
+      {
+        "kind": "news-added",
+        "id": "news-b7b21a70",
+        "detail": "Wowhead: Weekly Gold Quest Returns to Blackmaw Hold, Sunken Temple and Shaper's Terrace in WoW: Forever"
+      },
+      {
+        "kind": "change-updated",
+        "id": "item-count",
+        "detail": "The beta build showed 6,892 new items and 5,442 changed items. -> The beta build showed 6,927 new items and 5,442 changed items."
+      },
+      {
+        "kind": "change-updated",
+        "id": "spell-talent-count",
+        "detail": "The beta build showed 770 talent and spell changes compared with Classic. -> The beta build showed 772 talent and spell changes compared with Classic."
       }
     ],
     "changed": true
