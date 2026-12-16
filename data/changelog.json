@@ -1,53 +1,5 @@
 [
   {
-    "at": "2026-10-17T09:16:00.924Z",
-    "sourcesOk": [
-      "blizzard-news",
-      "wowhead-news",
-      "reddit-r-wow",
-      "foreverchanges"
-    ],
-    "sourcesFailed": [],
-    "log": [
-      {
-        "kind": "news-removed",
-        "id": "news-7971ad2c",
-        "detail": "r/wow: Forever’s respec system punishes the players we need the most"
-      },
-      {
-        "kind": "news-removed",
-        "id": "news-9f44c0ab",
-        "detail": "r/wow: QuestTogether has received a bunch of new features and a major round of polish ahead of Forever's release."
-      },
-      {
-        "kind": "news-removed",
-        "id": "news-4f32d743",
-        "detail": "r/wow: Horde mage race wow forever."
-      },
-      {
-        "kind": "news-removed",
-        "id": "news-96d2a2f6",
-        "detail": "r/wow: Potential New Mounts, Pets, and Cosmetics Discovered in Latest WoW: Forever Build"
-      },
-      {
-        "kind": "news-removed",
-        "id": "news-ee964d5b",
-        "detail": "r/wow: I've read up on all the forever beta changes..."
-      },
-      {
-        "kind": "news-removed",
-        "id": "news-c78ba540",
-        "detail": "r/wow: WoW Forever Beta Question"
-      },
-      {
-        "kind": "news-removed",
-        "id": "news-a51cd380",
-        "detail": "r/wow: wow forever beta"
-      }
-    ],
-    "changed": true
-  },
-  {
     "at": "2026-10-17T15:42:16.662Z",
     "sourcesOk": [
       "blizzard-news",
@@ -2966,6 +2918,38 @@
         "kind": "change-updated",
         "id": "spell-talent-count",
         "detail": "The beta build showed 770 talent and spell changes compared with Classic. -> The beta build showed 772 talent and spell changes compared with Classic."
+      }
+    ],
+    "changed": true
+  },
+  {
+    "at": "2026-12-16T21:13:19.100Z",
+    "sourcesOk": [
+      "blizzard-news",
+      "wowhead-news",
+      "foreverchanges"
+    ],
+    "sourcesFailed": [],
+    "log": [
+      {
+        "kind": "news-added",
+        "id": "news-0bcd85b3",
+        "detail": "Wowhead: New 22 Slot Bag Available in WoW: Forever"
+      },
+      {
+        "kind": "news-added",
+        "id": "news-c4e0ea16",
+        "detail": "Wowhead: World of Warcraft: Forever Hardcore Ruleset Goes Live February 4th"
+      },
+      {
+        "kind": "news-added",
+        "id": "news-2bdb537c",
+        "detail": "Wowhead: Earn 12 Legacy Points from Upcoming Hardcore Legacy Achievements in WoW: Forever"
+      },
+      {
+        "kind": "change-updated",
+        "id": "item-count",
+        "detail": "The beta build showed 6,927 new items and 5,442 changed items. -> The beta build showed 6,930 new items and 5,442 changed items."
       }
     ],
     "changed": true
