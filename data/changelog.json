@@ -1,22 +1,5 @@
 [
   {
-    "at": "2026-10-18T15:58:10.813Z",
-    "sourcesOk": [
-      "blizzard-news",
-      "wowhead-news",
-      "foreverchanges"
-    ],
-    "sourcesFailed": [],
-    "log": [
-      {
-        "kind": "news-added",
-        "id": "news-c64c53f5",
-        "detail": "Wowhead: Premade Groups Will Only Match Against Other Premades in WoW: Forever Battlegrounds"
-      }
-    ],
-    "changed": true
-  },
-  {
     "at": "2026-10-19T13:33:07.935Z",
     "sourcesOk": [
       "blizzard-news",
@@ -2960,6 +2943,23 @@
         "kind": "change-updated",
         "id": "item-count",
         "detail": "The beta build showed 6,930 new items and 5,442 changed items. -> The beta build showed 6,935 new items and 5,440 changed items."
+      }
+    ],
+    "changed": true
+  },
+  {
+    "at": "2026-12-17T13:24:32.455Z",
+    "sourcesOk": [
+      "blizzard-news",
+      "wowhead-news",
+      "foreverchanges"
+    ],
+    "sourcesFailed": [],
+    "log": [
+      {
+        "kind": "change-updated",
+        "id": "item-count",
+        "detail": "The beta build showed 6,935 new items and 5,440 changed items. -> The beta build showed 6,939 new items and 5,440 changed items."
       }
     ],
     "changed": true
