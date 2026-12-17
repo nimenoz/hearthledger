@@ -1,22 +1,5 @@
 [
   {
-    "at": "2026-10-19T13:33:07.935Z",
-    "sourcesOk": [
-      "blizzard-news",
-      "wowhead-news",
-      "foreverchanges"
-    ],
-    "sourcesFailed": [],
-    "log": [
-      {
-        "kind": "change-updated",
-        "id": "item-count",
-        "detail": "The beta build showed 5,594 new items and 4,581 changed items. -> The beta build showed 5,619 new items and 4,584 changed items."
-      }
-    ],
-    "changed": true
-  },
-  {
     "at": "2026-10-19T22:27:17.591Z",
     "sourcesOk": [
       "blizzard-news",
@@ -2960,6 +2943,33 @@
         "kind": "change-updated",
         "id": "item-count",
         "detail": "The beta build showed 6,935 new items and 5,440 changed items. -> The beta build showed 6,939 new items and 5,440 changed items."
+      }
+    ],
+    "changed": true
+  },
+  {
+    "at": "2026-12-17T22:14:09.633Z",
+    "sourcesOk": [
+      "blizzard-news",
+      "wowhead-news",
+      "foreverchanges"
+    ],
+    "sourcesFailed": [],
+    "log": [
+      {
+        "kind": "news-added",
+        "id": "news-7c55f19c",
+        "detail": "Wowhead: Should WoW: Forever Introduce Raid Consumable Vendors?"
+      },
+      {
+        "kind": "news-added",
+        "id": "news-687a03bb",
+        "detail": "Wowhead: Blizzard Releases New Video Highlighting Professions and Campfire Features in WoW: Forever"
+      },
+      {
+        "kind": "change-updated",
+        "id": "item-count",
+        "detail": "The beta build showed 6,939 new items and 5,440 changed items. -> The beta build showed 6,940 new items and 5,440 changed items."
       }
     ],
     "changed": true

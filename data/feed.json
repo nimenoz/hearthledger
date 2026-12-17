@@ -1,5 +1,5 @@
 {
-  "version": 106,
+  "version": 107,
   "updatedAt": "2026-12-17",
   "changes": [
     {
@@ -141,7 +141,7 @@
       "id": "item-count",
       "category": "Items",
       "title": "Thousands of item changes",
-      "forever": "The beta build showed 6,939 new items and 5,440 changed items.",
+      "forever": "The beta build showed 6,940 new items and 5,440 changed items.",
       "status": "reported",
       "source": "https://foreverchanges.pro/",
       "sourceLabel": "ForeverChanges (beta data)"
@@ -3697,6 +3697,30 @@
       "url": "https://www.wowhead.com/news=384268/hardcore-wow-forever-now-available-for-ptr-testing-patch-1-60-2-development",
       "sourceLabel": "Wowhead",
       "publishedAt": "2026-12-16",
+      "official": false,
+      "tags": [
+        "news"
+      ]
+    },
+    {
+      "id": "news-7c55f19c",
+      "title": "Should WoW: Forever Introduce Raid Consumable Vendors?",
+      "summary": "Raids are finally here in WoW: Forever, and there's been lots of community discussion about difficulty, consumables, and what a raid should actually be. Should consumables be added to vendors to reduce the cost? Continue reading »",
+      "url": "https://www.wowhead.com/news=384227/should-wow-forever-introduce-raid-consumable-vendors",
+      "sourceLabel": "Wowhead",
+      "publishedAt": "2026-12-17",
+      "official": false,
+      "tags": [
+        "news"
+      ]
+    },
+    {
+      "id": "news-687a03bb",
+      "title": "Blizzard Releases New Video Highlighting Professions and Campfire Features in WoW: Forever",
+      "summary": "Blizzard has released a new video highlighting professions and campfire features in WoW: Forever. Continue reading »",
+      "url": "https://www.wowhead.com/news=384281/blizzard-releases-new-video-highlighting-professions-and-campfire-features-in",
+      "sourceLabel": "Wowhead",
+      "publishedAt": "2026-12-17",
       "official": false,
       "tags": [
         "news"
