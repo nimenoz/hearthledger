@@ -1,6 +1,6 @@
 {
-  "version": 104,
-  "updatedAt": "2026-12-16",
+  "version": 105,
+  "updatedAt": "2026-12-17",
   "changes": [
     {
       "id": "release-date",
@@ -141,7 +141,7 @@
       "id": "item-count",
       "category": "Items",
       "title": "Thousands of item changes",
-      "forever": "The beta build showed 6,930 new items and 5,442 changed items.",
+      "forever": "The beta build showed 6,935 new items and 5,440 changed items.",
       "status": "reported",
       "source": "https://foreverchanges.pro/",
       "sourceLabel": "ForeverChanges (beta data)"
@@ -3671,6 +3671,30 @@
       "title": "Earn 12 Legacy Points from Upcoming Hardcore Legacy Achievements in WoW: Forever",
       "summary": "We've learned of 12 new Legacy achievements you can complete in the Hardcore ruleset. Continue reading »",
       "url": "https://www.wowhead.com/news=384263/earn-12-legacy-points-from-upcoming-hardcore-legacy-achievements-in-wow-forever",
+      "sourceLabel": "Wowhead",
+      "publishedAt": "2026-12-16",
+      "official": false,
+      "tags": [
+        "news"
+      ]
+    },
+    {
+      "id": "news-b3977c4e",
+      "title": "All New Items Discovered in WoW: Forever Yesterday - Barrow Deeps Final Bosses",
+      "summary": "The final four bosses of Barrow Deeps were released yesterday, which revealed many new items! Check out what has been revealed so far. Continue reading »",
+      "url": "https://www.wowhead.com/news=384265/all-new-items-discovered-in-wow-forever-yesterday-barrow-deeps-final-bosses",
+      "sourceLabel": "Wowhead",
+      "publishedAt": "2026-12-16",
+      "official": false,
+      "tags": [
+        "news"
+      ]
+    },
+    {
+      "id": "news-ce2bff57",
+      "title": "Hardcore WoW: Forever Now Available for PTR Testing - Patch 1.60.2 Development Notes",
+      "summary": "Blizzard has announced that Hardcore WoW: Forever is available for PTR testing in today's development notes. Continue reading »",
+      "url": "https://www.wowhead.com/news=384268/hardcore-wow-forever-now-available-for-ptr-testing-patch-1-60-2-development",
       "sourceLabel": "Wowhead",
       "publishedAt": "2026-12-16",
       "official": false,

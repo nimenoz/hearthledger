@@ -1,22 +1,5 @@
 [
   {
-    "at": "2026-10-17T15:42:16.662Z",
-    "sourcesOk": [
-      "blizzard-news",
-      "wowhead-news",
-      "foreverchanges"
-    ],
-    "sourcesFailed": [],
-    "log": [
-      {
-        "kind": "news-added",
-        "id": "news-94013ffc",
-        "detail": "Wowhead: What's Going on With Layering in WoW: Forever?"
-      }
-    ],
-    "changed": true
-  },
-  {
     "at": "2026-10-18T15:58:10.813Z",
     "sourcesOk": [
       "blizzard-news",
@@ -2950,6 +2933,33 @@
         "kind": "change-updated",
         "id": "item-count",
         "detail": "The beta build showed 6,927 new items and 5,442 changed items. -> The beta build showed 6,930 new items and 5,442 changed items."
+      }
+    ],
+    "changed": true
+  },
+  {
+    "at": "2026-12-17T06:04:55.710Z",
+    "sourcesOk": [
+      "blizzard-news",
+      "wowhead-news",
+      "foreverchanges"
+    ],
+    "sourcesFailed": [],
+    "log": [
+      {
+        "kind": "news-added",
+        "id": "news-b3977c4e",
+        "detail": "Wowhead: All New Items Discovered in WoW: Forever Yesterday - Barrow Deeps Final Bosses"
+      },
+      {
+        "kind": "news-added",
+        "id": "news-ce2bff57",
+        "detail": "Wowhead: Hardcore WoW: Forever Now Available for PTR Testing - Patch 1.60.2 Development Notes"
+      },
+      {
+        "kind": "change-updated",
+        "id": "item-count",
+        "detail": "The beta build showed 6,930 new items and 5,442 changed items. -> The beta build showed 6,935 new items and 5,440 changed items."
       }
     ],
     "changed": true
