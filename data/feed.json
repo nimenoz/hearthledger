@@ -1,6 +1,6 @@
 {
-  "version": 107,
-  "updatedAt": "2026-12-17",
+  "version": 108,
+  "updatedAt": "2026-12-18",
   "changes": [
     {
       "id": "release-date",
@@ -141,7 +141,7 @@
       "id": "item-count",
       "category": "Items",
       "title": "Thousands of item changes",
-      "forever": "The beta build showed 6,940 new items and 5,440 changed items.",
+      "forever": "The beta build showed 6,949 new items and 5,440 changed items.",
       "status": "reported",
       "source": "https://foreverchanges.pro/",
       "sourceLabel": "ForeverChanges (beta data)"
@@ -3721,6 +3721,30 @@
       "url": "https://www.wowhead.com/news=384281/blizzard-releases-new-video-highlighting-professions-and-campfire-features-in",
       "sourceLabel": "Wowhead",
       "publishedAt": "2026-12-17",
+      "official": false,
+      "tags": [
+        "news"
+      ]
+    },
+    {
+      "id": "news-a7169e0c",
+      "title": "More Mana Potions and Herbalism Changes - WoW: Forever Hotfixes for December 17th",
+      "summary": "Blizzard has announced hotfixes for today, which include more mana potion drops and herbalism changes! Continue reading »",
+      "url": "https://www.wowhead.com/news=384290/more-mana-potions-and-herbalism-changes-wow-forever-hotfixes-for-december-17th",
+      "sourceLabel": "Wowhead",
+      "publishedAt": "2026-12-18",
+      "official": false,
+      "tags": [
+        "news"
+      ]
+    },
+    {
+      "id": "news-2377558f",
+      "title": "Massive Buffs to Herbalism in WoW: Forever - Black Lotus from Random Flowers",
+      "summary": "Herbalism has just received a massive buff in WoW: Forever, as Black Lotus is dropping from random flowers and nodes are granting more herbs! Continue reading »",
+      "url": "https://www.wowhead.com/news=384289/massive-buffs-to-herbalism-in-wow-forever-black-lotus-from-random-flowers",
+      "sourceLabel": "Wowhead",
+      "publishedAt": "2026-12-18",
       "official": false,
       "tags": [
         "news"
