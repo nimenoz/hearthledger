@@ -1,32 +1,5 @@
 [
   {
-    "at": "2026-10-20T17:17:25.008Z",
-    "sourcesOk": [
-      "blizzard-news",
-      "wowhead-news",
-      "foreverchanges"
-    ],
-    "sourcesFailed": [],
-    "log": [
-      {
-        "kind": "news-added",
-        "id": "news-d252b4d1",
-        "detail": "Wowhead: Explore the New Dungeons of World of Warcraft: Forever"
-      },
-      {
-        "kind": "news-added",
-        "id": "news-98a67e9e",
-        "detail": "Wowhead: New Ring of Blood Style Quest Coming in WoW: Forever"
-      },
-      {
-        "kind": "change-updated",
-        "id": "item-count",
-        "detail": "The beta build showed 5,620 new items and 4,586 changed items. -> The beta build showed 5,620 new items and 4,587 changed items."
-      }
-    ],
-    "changed": true
-  },
-  {
     "at": "2026-10-20T21:43:04.021Z",
     "sourcesOk": [
       "blizzard-news",
@@ -2970,6 +2943,38 @@
         "kind": "change-updated",
         "id": "item-count",
         "detail": "The beta build showed 6,949 new items and 5,440 changed items. -> The beta build showed 6,950 new items and 5,440 changed items."
+      }
+    ],
+    "changed": true
+  },
+  {
+    "at": "2026-12-18T22:09:16.295Z",
+    "sourcesOk": [
+      "blizzard-news",
+      "wowhead-news",
+      "foreverchanges"
+    ],
+    "sourcesFailed": [],
+    "log": [
+      {
+        "kind": "news-added",
+        "id": "news-cce890c1",
+        "detail": "Wowhead: [FIXED] NA Auction House Suddenly Disabled in WoW: Forever"
+      },
+      {
+        "kind": "news-added",
+        "id": "news-0261e701",
+        "detail": "Wowhead: Campfire Buffs No Longer Lost When Receiving Similar Buff in WoW: Forever"
+      },
+      {
+        "kind": "news-added",
+        "id": "news-de59ce39",
+        "detail": "Wowhead: WoW: Forever Hardcore Ruleset, Midnight Season 2 Wrap-Up, Eclipse Update - WoW Weekly Recap"
+      },
+      {
+        "kind": "news-added",
+        "id": "news-885ba269",
+        "detail": "Wowhead: Elder Minderel in Hyjal Summit Didn't Get Nerfed in WoW: Forever"
       }
     ],
     "changed": true

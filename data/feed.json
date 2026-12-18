@@ -1,5 +1,5 @@
 {
-  "version": 109,
+  "version": 110,
   "updatedAt": "2026-12-18",
   "changes": [
     {
@@ -3743,6 +3743,54 @@
       "title": "Massive Buffs to Herbalism in WoW: Forever - Black Lotus from Random Flowers",
       "summary": "Herbalism has just received a massive buff in WoW: Forever, as Black Lotus is dropping from random flowers and nodes are granting more herbs! Continue reading »",
       "url": "https://www.wowhead.com/news=384289/massive-buffs-to-herbalism-in-wow-forever-black-lotus-from-random-flowers",
+      "sourceLabel": "Wowhead",
+      "publishedAt": "2026-12-18",
+      "official": false,
+      "tags": [
+        "news"
+      ]
+    },
+    {
+      "id": "news-cce890c1",
+      "title": "[FIXED] NA Auction House Suddenly Disabled in WoW: Forever",
+      "summary": "The Auction House is currently closed on NA servers in WoW: Forever and players are unable to purchase or sell items. Continue reading »",
+      "url": "https://www.wowhead.com/news=384304/auction-house-disabled-in-wow-forever",
+      "sourceLabel": "Wowhead",
+      "publishedAt": "2026-12-18",
+      "official": false,
+      "tags": [
+        "news"
+      ]
+    },
+    {
+      "id": "news-0261e701",
+      "title": "Campfire Buffs No Longer Lost When Receiving Similar Buff in WoW: Forever",
+      "summary": "Blizzard announced that Campfire buffs are no longer lost when receiving a similar class buff, and will return if the buff is removed. Continue reading »",
+      "url": "https://www.wowhead.com/news=384302/campfire-buffs-no-longer-lost-when-receiving-similar-buff",
+      "sourceLabel": "Wowhead",
+      "publishedAt": "2026-12-18",
+      "official": false,
+      "tags": [
+        "news"
+      ]
+    },
+    {
+      "id": "news-de59ce39",
+      "title": "WoW: Forever Hardcore Ruleset, Midnight Season 2 Wrap-Up, Eclipse Update - WoW Weekly Recap",
+      "summary": "Blizzard has recapped some of the important WoW news this week, including the release date of WoW: Forever Hardcore, Patch 12.2 being delayed, and more! Continue reading »",
+      "url": "https://www.wowhead.com/news=384299/wow-forever-hardcore-ruleset-midnight-season-2-wrap-up-eclipse-update-wow-weekly",
+      "sourceLabel": "Wowhead",
+      "publishedAt": "2026-12-18",
+      "official": false,
+      "tags": [
+        "news"
+      ]
+    },
+    {
+      "id": "news-885ba269",
+      "title": "Elder Minderel in Hyjal Summit Didn't Get Nerfed in WoW: Forever",
+      "summary": "Blizzard recently posted massive nerfs for Hyjal Summit, but they didn't apply any nerfs to Elder Minderel in the game. Edit: This has now been fixed. Continue reading »",
+      "url": "https://www.wowhead.com/news=384294/elder-minderel-in-hyjal-summit-didnt-get-nerfed-after-all",
       "sourceLabel": "Wowhead",
       "publishedAt": "2026-12-18",
       "official": false,
