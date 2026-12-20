@@ -1,5 +1,5 @@
 {
-  "version": 113,
+  "version": 114,
   "updatedAt": "2026-12-20",
   "changes": [
     {
@@ -3841,6 +3841,18 @@
       "url": "https://www.wowhead.com/news=384301/another-secret-quest-chain-discovered-in-wow-forever",
       "sourceLabel": "Wowhead",
       "publishedAt": "2026-12-18",
+      "official": false,
+      "tags": [
+        "news"
+      ]
+    },
+    {
+      "id": "news-11b338a8",
+      "title": "The Weekly Reset with Taliesin and Evitel: Forever, Eclipse, and the Upshot of Ion's Announcement",
+      "summary": "Taliesin and Evitel check out the latest news for both Forever and Retail, take a look at what's coming in 12.2, and get into what Ion's announcement may mean for content and bugs going forward. Continue reading »",
+      "url": "https://www.wowhead.com/news=384269/the-weekly-reset-with-taliesin-and-evitel-forever-eclipse-and-the-upshot-of-ions",
+      "sourceLabel": "Wowhead",
+      "publishedAt": "2026-12-20",
       "official": false,
       "tags": [
         "news"
