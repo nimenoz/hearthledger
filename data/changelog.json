@@ -1,22 +1,5 @@
 [
   {
-    "at": "2026-10-22T04:59:58.214Z",
-    "sourcesOk": [
-      "blizzard-news",
-      "wowhead-news",
-      "foreverchanges"
-    ],
-    "sourcesFailed": [],
-    "log": [
-      {
-        "kind": "news-added",
-        "id": "news-33ac8094",
-        "detail": "Wowhead: World of Warcraft: Forever Beta Will Return Shortly"
-      }
-    ],
-    "changed": true
-  },
-  {
     "at": "2026-10-22T17:17:54.406Z",
     "sourcesOk": [
       "blizzard-news",
@@ -2970,6 +2953,23 @@
         "kind": "news-added",
         "id": "news-11b338a8",
         "detail": "Wowhead: The Weekly Reset with Taliesin and Evitel: Forever, Eclipse, and the Upshot of Ion's Announcement"
+      }
+    ],
+    "changed": true
+  },
+  {
+    "at": "2026-12-21T05:52:39.765Z",
+    "sourcesOk": [
+      "blizzard-news",
+      "wowhead-news",
+      "foreverchanges"
+    ],
+    "sourcesFailed": [],
+    "log": [
+      {
+        "kind": "change-updated",
+        "id": "item-count",
+        "detail": "The beta build showed 6,952 new items and 5,440 changed items. -> The beta build showed 6,954 new items and 5,440 changed items."
       }
     ],
     "changed": true
