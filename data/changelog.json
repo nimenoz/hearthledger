@@ -1,22 +1,5 @@
 [
   {
-    "at": "2026-10-23T11:48:40.058Z",
-    "sourcesOk": [
-      "blizzard-news",
-      "wowhead-news",
-      "foreverchanges"
-    ],
-    "sourcesFailed": [],
-    "log": [
-      {
-        "kind": "change-updated",
-        "id": "item-count",
-        "detail": "The beta build showed 5,630 new items and 4,588 changed items. -> The beta build showed 5,745 new items and 4,594 changed items."
-      }
-    ],
-    "changed": true
-  },
-  {
     "at": "2026-10-23T17:15:40.074Z",
     "sourcesOk": [
       "blizzard-news",
@@ -2945,6 +2928,23 @@
         "kind": "change-updated",
         "id": "item-count",
         "detail": "The beta build showed 6,954 new items and 5,440 changed items. -> The beta build showed 6,955 new items and 5,452 changed items."
+      }
+    ],
+    "changed": true
+  },
+  {
+    "at": "2026-12-22T14:18:54.203Z",
+    "sourcesOk": [
+      "blizzard-news",
+      "wowhead-news",
+      "foreverchanges"
+    ],
+    "sourcesFailed": [],
+    "log": [
+      {
+        "kind": "news-added",
+        "id": "news-7f860266",
+        "detail": "Wowhead: Another Mage Gold Farm Removed - Shaper's Terrace Hotfixed in WoW: Forever"
       }
     ],
     "changed": true
