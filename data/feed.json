@@ -1,5 +1,5 @@
 {
-  "version": 118,
+  "version": 119,
   "updatedAt": "2026-12-22",
   "changes": [
     {
@@ -141,7 +141,7 @@
       "id": "item-count",
       "category": "Items",
       "title": "Thousands of item changes",
-      "forever": "The beta build showed 6,955 new items and 5,452 changed items.",
+      "forever": "The beta build showed 6,955 new items and 5,457 changed items.",
       "status": "reported",
       "source": "https://foreverchanges.pro/",
       "sourceLabel": "ForeverChanges (beta data)"
@@ -3911,6 +3911,54 @@
       "title": "Another Mage Gold Farm Removed - Shaper's Terrace Hotfixed in WoW: Forever",
       "summary": "Shortly after last week's Krol'dok Stronghold fix, the Mage gold farm in Shaper's Terrace has now been hotfixed in WoW: Forever. Continue reading »",
       "url": "https://www.wowhead.com/news=384321/another-mage-gold-farm-removed-shapers-terrace-hotfixed-in-wow-forever",
+      "sourceLabel": "Wowhead",
+      "publishedAt": "2026-12-22",
+      "official": false,
+      "tags": [
+        "news"
+      ]
+    },
+    {
+      "id": "news-7801bd99",
+      "title": "Nerfs to Dragonbreath Chili and Oil Consumables in WoW: Forever",
+      "summary": "There are some nerfs to Dragonbreath Chili and Oil consumables in WoW: Forever. Continue reading »",
+      "url": "https://www.wowhead.com/news=384329/nerfs-to-dragonbreath-chili-and-oil-consumables-in-wow-forever",
+      "sourceLabel": "Wowhead",
+      "publishedAt": "2026-12-22",
+      "official": false,
+      "tags": [
+        "news"
+      ]
+    },
+    {
+      "id": "news-534598c0",
+      "title": "Arcanum of Rapidity Enchant Buffed for Casters in WoW: Forever Hotfix",
+      "summary": "In the latest hotfixes, the Arcanum of Rapidity enchant has been buffed for casters! Continue reading »",
+      "url": "https://www.wowhead.com/news=384328/arcanum-of-rapidity-enchant-buffed-for-casters-in-wow-forever-hotfix",
+      "sourceLabel": "Wowhead",
+      "publishedAt": "2026-12-22",
+      "official": false,
+      "tags": [
+        "news"
+      ]
+    },
+    {
+      "id": "news-2d4051ae",
+      "title": "Complete Stratholme and Scholomance for This Week's Gold Quest in WoW: Forever",
+      "summary": "For the first time in WoW: Forever, the weekly gold quest asks players to complete Stratholme and Scholomance! Continue reading »",
+      "url": "https://www.wowhead.com/news=384325/complete-stratholme-and-scholomance-for-this-weeks-gold-quest-in-wow-forever",
+      "sourceLabel": "Wowhead",
+      "publishedAt": "2026-12-22",
+      "official": false,
+      "tags": [
+        "news"
+      ]
+    },
+    {
+      "id": "news-43f88423",
+      "title": "Rare Mount Drop from Hyjal Summit Renamed in WoW: Forever",
+      "summary": "There’s a rare mount that drops from the final boss of the Hyjal Summit raid, and it has just been renamed! Continue reading »",
+      "url": "https://www.wowhead.com/news=384296/rare-mount-drop-from-hyjal-summit-renamed-in-wow-forever",
       "sourceLabel": "Wowhead",
       "publishedAt": "2026-12-22",
       "official": false,

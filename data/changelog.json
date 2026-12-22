@@ -1,37 +1,5 @@
 [
   {
-    "at": "2026-10-23T17:15:40.074Z",
-    "sourcesOk": [
-      "blizzard-news",
-      "wowhead-news",
-      "foreverchanges"
-    ],
-    "sourcesFailed": [],
-    "log": [
-      {
-        "kind": "news-added",
-        "id": "news-9e18a9b6",
-        "detail": "Wowhead: Get Your WoW: Forever Beta Stats"
-      },
-      {
-        "kind": "news-added",
-        "id": "news-6ecc5f6b",
-        "detail": "Wowhead: Dalaran Updated Ahead of the Beta's End in WoW: Forever"
-      },
-      {
-        "kind": "news-added",
-        "id": "news-f701486c",
-        "detail": "Wowhead: Who is WoW: Forever Meant For? Blizzard Discusses on Forever Podcast"
-      },
-      {
-        "kind": "change-updated",
-        "id": "item-count",
-        "detail": "The beta build showed 5,745 new items and 4,594 changed items. -> The beta build showed 5,754 new items and 4,595 changed items."
-      }
-    ],
-    "changed": true
-  },
-  {
     "at": "2026-10-23T21:30:03.498Z",
     "sourcesOk": [
       "blizzard-news",
@@ -2945,6 +2913,43 @@
         "kind": "news-added",
         "id": "news-7f860266",
         "detail": "Wowhead: Another Mage Gold Farm Removed - Shaper's Terrace Hotfixed in WoW: Forever"
+      }
+    ],
+    "changed": true
+  },
+  {
+    "at": "2026-12-22T23:16:35.125Z",
+    "sourcesOk": [
+      "blizzard-news",
+      "wowhead-news",
+      "foreverchanges"
+    ],
+    "sourcesFailed": [],
+    "log": [
+      {
+        "kind": "news-added",
+        "id": "news-7801bd99",
+        "detail": "Wowhead: Nerfs to Dragonbreath Chili and Oil Consumables in WoW: Forever"
+      },
+      {
+        "kind": "news-added",
+        "id": "news-534598c0",
+        "detail": "Wowhead: Arcanum of Rapidity Enchant Buffed for Casters in WoW: Forever Hotfix"
+      },
+      {
+        "kind": "news-added",
+        "id": "news-2d4051ae",
+        "detail": "Wowhead: Complete Stratholme and Scholomance for This Week's Gold Quest in WoW: Forever"
+      },
+      {
+        "kind": "news-added",
+        "id": "news-43f88423",
+        "detail": "Wowhead: Rare Mount Drop from Hyjal Summit Renamed in WoW: Forever"
+      },
+      {
+        "kind": "change-updated",
+        "id": "item-count",
+        "detail": "The beta build showed 6,955 new items and 5,452 changed items. -> The beta build showed 6,955 new items and 5,457 changed items."
       }
     ],
     "changed": true
