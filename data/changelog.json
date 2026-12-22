@@ -1,37 +1,5 @@
 [
   {
-    "at": "2026-10-22T21:43:52.850Z",
-    "sourcesOk": [
-      "blizzard-news",
-      "wowhead-news",
-      "foreverchanges"
-    ],
-    "sourcesFailed": [],
-    "log": [
-      {
-        "kind": "news-added",
-        "id": "news-0313bfe7",
-        "detail": "Wowhead: Blizzard Teases Raid Philosophy and Encounters for WoW: Forever"
-      },
-      {
-        "kind": "news-added",
-        "id": "news-8f33bb6d",
-        "detail": "Wowhead: Blizzard Performing Forever Beta Realm Restarts Soon"
-      },
-      {
-        "kind": "news-added",
-        "id": "news-882a4f5f",
-        "detail": "Wowhead: Blizzard Confirms Molten Core Will Have New Mechanics in WoW: Forever"
-      },
-      {
-        "kind": "news-added",
-        "id": "news-bd5f199f",
-        "detail": "Wowhead: The WoW: Forever End of Beta Celebration Has Begun ft. Azuregos and Kazzak"
-      }
-    ],
-    "changed": true
-  },
-  {
     "at": "2026-10-23T11:48:40.058Z",
     "sourcesOk": [
       "blizzard-news",
@@ -2945,6 +2913,38 @@
         "kind": "news-added",
         "id": "news-4db1ea19",
         "detail": "Wowhead: Everything About Tier 1 Tokens in WoW: Forever - Boss Drops and Required Dungeons"
+      }
+    ],
+    "changed": true
+  },
+  {
+    "at": "2026-12-22T00:47:05.284Z",
+    "sourcesOk": [
+      "blizzard-news",
+      "wowhead-news",
+      "foreverchanges"
+    ],
+    "sourcesFailed": [],
+    "log": [
+      {
+        "kind": "news-added",
+        "id": "news-1d3de7d9",
+        "detail": "Wowhead: Eighth Boss of Barrow Deeps Nerfed in WoW: Forever"
+      },
+      {
+        "kind": "news-added",
+        "id": "news-06896d52",
+        "detail": "Wowhead: Mage Buffs Coming Tomorrow with Weekly Reset in WoW: Forever"
+      },
+      {
+        "kind": "news-added",
+        "id": "news-14acc2e7",
+        "detail": "Wowhead: Blizzard Once Again Confirms No Plans for WoW Token or Boost in Forever"
+      },
+      {
+        "kind": "change-updated",
+        "id": "item-count",
+        "detail": "The beta build showed 6,954 new items and 5,440 changed items. -> The beta build showed 6,955 new items and 5,452 changed items."
       }
     ],
     "changed": true

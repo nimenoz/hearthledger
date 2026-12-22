@@ -1,6 +1,6 @@
 {
-  "version": 116,
-  "updatedAt": "2026-12-21",
+  "version": 117,
+  "updatedAt": "2026-12-22",
   "changes": [
     {
       "id": "release-date",
@@ -141,7 +141,7 @@
       "id": "item-count",
       "category": "Items",
       "title": "Thousands of item changes",
-      "forever": "The beta build showed 6,954 new items and 5,440 changed items.",
+      "forever": "The beta build showed 6,955 new items and 5,452 changed items.",
       "status": "reported",
       "source": "https://foreverchanges.pro/",
       "sourceLabel": "ForeverChanges (beta data)"
@@ -3863,6 +3863,42 @@
       "title": "Everything About Tier 1 Tokens in WoW: Forever - Boss Drops and Required Dungeons",
       "summary": "Six Tier Tokens can be obtained across the three raids in WoW: Forever. Here's where to get each token! Continue reading »",
       "url": "https://www.wowhead.com/news=384297/everything-about-tier-1-tokens-in-wow-forever-boss-drops-and-required-dungeons",
+      "sourceLabel": "Wowhead",
+      "publishedAt": "2026-12-21",
+      "official": false,
+      "tags": [
+        "news"
+      ]
+    },
+    {
+      "id": "news-1d3de7d9",
+      "title": "Eighth Boss of Barrow Deeps Nerfed in WoW: Forever",
+      "summary": "The raid nerfs continue, as the eighth boss of Barrow Deeps has just been nerfed! Continue reading »",
+      "url": "https://www.wowhead.com/news=384318/eighth-boss-of-barrow-deeps-nerfed-in-wow-forever",
+      "sourceLabel": "Wowhead",
+      "publishedAt": "2026-12-21",
+      "official": false,
+      "tags": [
+        "news"
+      ]
+    },
+    {
+      "id": "news-06896d52",
+      "title": "Mage Buffs Coming Tomorrow with Weekly Reset in WoW: Forever",
+      "summary": "Blizzard has announced that mages are getting buffs with the weekly maintenance tomorrow! Continue reading »",
+      "url": "https://www.wowhead.com/news=384317/mage-buffs-coming-tomorrow-with-weekly-reset",
+      "sourceLabel": "Wowhead",
+      "publishedAt": "2026-12-21",
+      "official": false,
+      "tags": [
+        "news"
+      ]
+    },
+    {
+      "id": "news-14acc2e7",
+      "title": "Blizzard Once Again Confirms No Plans for WoW Token or Boost in Forever",
+      "summary": "Blizzard has addressed the rumors on social media regarding the WoW Token in Forever, once again confirming that there are no plans for the token to be added to the game. Continue reading »",
+      "url": "https://www.wowhead.com/news=384316/blizzard-once-again-confirms-no-plans-for-wow-token-or-boost-in-forever",
       "sourceLabel": "Wowhead",
       "publishedAt": "2026-12-21",
       "official": false,
