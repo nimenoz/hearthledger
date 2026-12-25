@@ -1,6 +1,6 @@
 {
-  "version": 121,
-  "updatedAt": "2026-12-23",
+  "version": 122,
+  "updatedAt": "2026-12-25",
   "changes": [
     {
       "id": "release-date",
@@ -141,7 +141,7 @@
       "id": "item-count",
       "category": "Items",
       "title": "Thousands of item changes",
-      "forever": "The beta build showed 6,955 new items and 5,457 changed items.",
+      "forever": "The beta build showed 6,956 new items and 5,457 changed items.",
       "status": "reported",
       "source": "https://foreverchanges.pro/",
       "sourceLabel": "ForeverChanges (beta data)"

@@ -1,22 +1,5 @@
 [
   {
-    "at": "2026-10-26T13:15:44.647Z",
-    "sourcesOk": [
-      "blizzard-news",
-      "wowhead-news",
-      "foreverchanges"
-    ],
-    "sourcesFailed": [],
-    "log": [
-      {
-        "kind": "news-added",
-        "id": "news-f6ebfd36",
-        "detail": "Wowhead: The WoW: Forever Beta PvP Tournament: Results, Winners, Statistics"
-      }
-    ],
-    "changed": true
-  },
-  {
     "at": "2026-10-26T22:45:32.525Z",
     "sourcesOk": [
       "blizzard-news",
@@ -2935,6 +2918,23 @@
         "kind": "change-updated",
         "id": "item-count",
         "detail": "The beta build showed 7,019 new items and 5,457 changed items. -> The beta build showed 6,955 new items and 5,457 changed items."
+      }
+    ],
+    "changed": true
+  },
+  {
+    "at": "2026-12-25T18:49:04.858Z",
+    "sourcesOk": [
+      "blizzard-news",
+      "wowhead-news",
+      "foreverchanges"
+    ],
+    "sourcesFailed": [],
+    "log": [
+      {
+        "kind": "change-updated",
+        "id": "item-count",
+        "detail": "The beta build showed 6,955 new items and 5,457 changed items. -> The beta build showed 6,956 new items and 5,457 changed items."
       }
     ],
     "changed": true
